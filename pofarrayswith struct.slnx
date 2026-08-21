@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pofarrayswith struct/pofarrayswith struct.vcxproj" Id="855fadfc-fee2-4a55-9b3b-424eda9dcf92" />
+</Solution>
